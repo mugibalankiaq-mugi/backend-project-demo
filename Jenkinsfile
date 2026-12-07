@@ -17,10 +17,10 @@ pipeline {
                     rm -rf backend-project-demo
                     git clone https://github.com/mugibalankiaq-mugi/backend-project-demo.git
                     cd backend-project-demo
-                    docker stop backend-app || true
-                    docker rm backend-app || true
-                    docker build -t backend-app .
-                    docker run -d --name backend-app -p 5001:5000 backend-app
+                    sudo docker stop backend-app || true
+                    sudo docker rm backend-app || true
+                    sudo docker build -t backend-app .
+                    sudo docker run -d --name backend-app -p 5001:5000 backend-app
                     '
                     """
                 }
